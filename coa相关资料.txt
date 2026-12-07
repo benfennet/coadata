@@ -1,0 +1,7 @@
+客户端启动器:https://github.com/svenbledt/CoaLauncher-Releases/releases/latest
+服务端源码:https://github.com/Conquest-of-AzerothCore/azerothcore-wotlk-coa
+官方服务器官方:https://coa-core.cc
+服务端构建：https://github.com/Corfirean/coa-server-build/
+WINDOWS服务端:https://github.com/Corfirean/coa-server-build/
+登陆器相关：https://github.com/firstoni-dev/ascension-extensions-reconstruction
+登陆器相关：https://github.com/Drauku/coa-extensions-builder-temp
